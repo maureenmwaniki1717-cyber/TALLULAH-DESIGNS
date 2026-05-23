@@ -1,0 +1,6 @@
+{
+  "name": "Tallulah Designs",
+  "description": "A clean, modern service website for Tallulah Designs, a creative design studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
